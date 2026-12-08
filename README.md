@@ -70,13 +70,7 @@ A passionate and detail-oriented Full-Stack Developer with expertise in designin
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=dangtrungc4%2Fai-office-3d.git&type=timeline&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dangtrungc4/ai-office-3d.git&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=dangtrungc4/ai-office-3d.git&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dangtrungc4/ai-office-3d.git&type=date&legend=top-left" />
- </picture>
-</a>
+[![Star History Chart](https://api.star-history.com/chart?repos=dangtrungc4/ai-office-3d.git&type=date&legend=top-left)](https://www.star-history.com/?repos=dangtrungc4%2Fai-office-3d.git&type=date&legend=top-left)
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
